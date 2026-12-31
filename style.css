@@ -29,3 +29,6 @@ button{background:none;border:none;padding:0;color:inherit;font:inherit;cursor:p
 .phone{padding:0 12px}
 #game{background:radial-gradient(ellipse 42% 75% at 75% 50%,#144988 0%,#0b2142 48%,transparent 100%),#070a10}
 @media(max-width:850px){.phone{width:min(230px,75vw);transform:rotate(5deg)}#game{background:radial-gradient(ellipse 72% 40% at 50% 75%,#184782,transparent)}}
+
+.phone .display{aspect-ratio:9/16}.art .display img{left:0;top:0;width:100%;height:auto}.phone:before{top:3%}.phone:after{top:96%}
+.shots31{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:26px 0}.shots31 button{padding:0;overflow:hidden;border-radius:16px;border:var(--line);cursor:zoom-in;background:#060a12}.shots31 img{display:block;width:100%;height:auto}.shots31 button:hover{border-color:var(--blue)}@media(max-width:720px){.shots31{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}article{overflow-wrap:anywhere}
